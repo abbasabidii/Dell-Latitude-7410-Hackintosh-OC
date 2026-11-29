@@ -6,7 +6,7 @@
 # Dell Latitude 7410 · macOS Hackintosh
 
 **A daily-driver OpenCore EFI for the Dell Latitude 7410.**
-Sleep, audio, Wi-Fi, Bluetooth, iServices and Thunderbolt all working.
+Sleep, audio, Wi-Fi, Bluetooth, AirDrop, iServices and Thunderbolt all working.
 
 <br>
 
@@ -63,7 +63,7 @@ Sleep, audio, Wi-Fi, Bluetooth, iServices and Thunderbolt all working.
 
 | macOS | Status | SecureBootModel | Notes |
 | :-- | :-- | :-- | :-- |
-| Tahoe 26 | ✅ Compatible | Default | [ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm.git) and [SimpleHDA](https://github.com/laobamac/SimpleHDA/releases) for Wifi and Audio |
+| Tahoe 26 | ✅ Compatible | `j214k` | [ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm.git) and [SimpleHDA](https://github.com/laobamac/SimpleHDA/releases) for Wifi and Audio |
 | Sequoia 15 | ✅ Daily driver (15.8.2) | `j214k` | Working iServices setup OOB |
 | Sonoma 14 | ✅ Compatible | `j214k` | Working iServices setup OOB  |
 | Ventura 13 | ✅ Compatible | `j214k` | Working iServices setup OOB |
@@ -147,7 +147,7 @@ Reboot.
 
 **Wi-Fi**
 
-- Install Laobamac's [Airportitlwm](https://github.com/laobamac/itlwm/releases)
+- Install [ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm.git)
 
 ---
 
