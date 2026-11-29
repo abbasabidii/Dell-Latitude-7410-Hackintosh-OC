@@ -63,10 +63,10 @@ Sleep, audio, Wi-Fi, Bluetooth, iServices and Thunderbolt all working.
 
 | macOS | Status | SecureBootModel | Notes |
 | :-- | :-- | :-- | :-- |
-| Tahoe 26 | ✅ Compatible | Default | Laobamac [Airportitlwm](https://github.com/laobamac/itlwm/releases) and [SimpleHDA](https://github.com/laobamac/SimpleHDA/releases) for Wifi and Audio |
-| Sequoia 15 | ✅ Daily driver (15.8.2) | `j215` or `j223` | Working iServices setup OOB |
-| Sonoma 14 | ✅ Compatible | Disabled | See Releases | Disabled due to installer boot and OCLP Wi-Fi patching issues | 
-| Ventura 13 | ✅ Compatible | `j215` or `j223` | Working iServices setup OOB |
+| Tahoe 26 | ✅ Compatible | Default | [ForbiddenItlwm](https://github.com/retropineaple/ForbiddenItlwm.git) and [SimpleHDA](https://github.com/laobamac/SimpleHDA/releases) for Wifi and Audio |
+| Sequoia 15 | ✅ Daily driver (15.8.2) | `j214k` | Working iServices setup OOB |
+| Sonoma 14 | ✅ Compatible | `j214k` | Working iServices setup OOB  |
+| Ventura 13 | ✅ Compatible | `j214k` | Working iServices setup OOB |
 ---
 
 ## 💻 Specs
